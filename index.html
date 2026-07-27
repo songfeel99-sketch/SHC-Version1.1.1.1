@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ប្រព័ន្ធគ្រប់គ្រងសិស្សតាមថ្នាក់ - សាលារៀន</title>
+    <!-- Google Fonts for Khmer -->
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Style CSS -->
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>ប្រព័ន្ធគ្រប់គ្រងបញ្ជីឈ្មោះសិស្សតាមថ្នាក់</h1>
+        <a href="https://docs.google.com/spreadsheets/d/1qLiv7xx4iqT6Kpp5Ej2w4qrnUFwO5ET36FWuTzNDVl0/edit?usp=sharing" target="_blank" class="gsheet-link">
+            📊 បើកមើល Google Sheet ដើម
+        </a>
+    </header>
+
+    <!-- ថ្នាក់ទាំង ៧ -->
+    <div class="tabs-container" id="tabsContainer"></div>
+
+    <!-- ផ្នែកទិន្នន័យថ្នាក់ -->
+    <div class="panel">
+        <div class="panel-header">
+            <div class="panel-title" id="currentTeacherTitle">ថ្នាក់រៀន</div>
+            <div>ចំនួនសិស្សសរុប: <strong id="studentCount">0</strong> នាក់</div>
+        </div>
+
+        <!-- ទម្រង់ថែមសិស្ស -->
+        <form class="add-form" id="studentForm">
+            <input type="text" id="studentName" class="form-control" placeholder="គោត្តនាម និង នាមសិស្ស" required>
+            <select id="studentGender" class="form-control" required>
+                <option value="">-- ជ្រើសរើសភេទ --</option>
+                <option value="ប្រុស">ប្រុស</option>
+                <option value="ស្រី">ស្រី</option>
+            </select>
+            <input type="date" id="studentDob" class="form-control" required>
+            <button type="submit" class="btn-submit">+ បញ្ចូលសិស្ស</button>
+        </form>
+
+        <!-- តារាងសិស្ស -->
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="text-center" style="width: 60px;">ល.រ</th>
+                        <th>គោត្តនាម និង នាមសិស្ស</th>
+                        <th class="text-center" style="width: 100px;">ភេទ</th>
+                        <th class="text-center" style="width: 150px;">ថ្ងៃ ខែ ឆ្នាំកំណើត</th>
+                        <th class="text-center" style="width: 80px;">សកម្មភាព</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTableBody">
+                    <!-- ទិន្នន័យសិស្សនឹងបង្ហាញនៅទីនេះ -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- Main JavaScript -->
+<script src="../js/app.js"></script>
+</body>
+</html>
